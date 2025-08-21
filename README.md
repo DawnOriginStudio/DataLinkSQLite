@@ -1,5 +1,7 @@
 # DataLinkSQLite Plugin for Unreal Engine
 
+[Buy On fab.com](https://www.fab.com/zh-cn/listings/36426a53-403d-4171-85c7-464926285069)
+
 ## Introduction
 
 DataLinkSQLite is a powerful SQLite database integration plugin for Unreal Engine, developed by Fab.com. This plugin provides a seamless way to incorporate SQLite database functionality directly into your Unreal Engine projects, allowing for efficient data storage, retrieval, and management within your games and applications.
